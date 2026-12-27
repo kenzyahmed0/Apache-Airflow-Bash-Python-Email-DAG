@@ -47,13 +47,13 @@ Task 3: Send Email
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/kenzyahmed0/Apache-Airflow-Bash-Python-Email-DAG.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd cloud
+cd Apache-Airflow-Bash-Python-Email-DAG
 ```
 
 3. Start Airflow:
